@@ -1,0 +1,21 @@
+{
+ "schema": "tenvyre-reveal-v1",
+ "batch": "2026-11-18T211156Z",
+ "record": {
+  "class": "projections",
+  "id": "projections:2027:changes:2026-11-18T210738Z",
+  "madeAt": "2026-11-18T21:07:38Z",
+  "sha256": "c7b34d5c457f975ebe0f9ec873e37731384400b2ca6103e4ccacad644c6e60f5",
+  "source": "projections/2027/versions/changes/2026-11/2026-11-18T210738Z.json",
+  "subject": {
+   "kind": "changes",
+   "season": 2027
+  }
+ },
+ "salt": "77e4384f3b4d26d0782df7e21fd3b444b500d4cba2e9ab7aa14f1fc30e5b38c1",
+ "proof": {
+  "index": 0,
+  "count": 1,
+  "path": []
+ }
+}

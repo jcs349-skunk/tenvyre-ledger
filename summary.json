@@ -1,24 +1,24 @@
 {
  "schema": "tenvyre-audit-summary-v1",
- "at": "2026-11-20T15:13:36.718Z",
+ "at": "2026-12-30T17:04:43.468Z",
  "committed": {
   "odds": 0,
   "rates": 0,
-  "projections": 33,
+  "projections": 106,
   "calls": 0,
   "campaign": 0,
-  "total": 33
+  "total": 106
  },
  "roots": {
-  "batches": 295,
+  "batches": 296,
   "heartbeats": 271,
-  "calls": 33,
+  "calls": 106,
   "matches": true
  },
  "stamped": {
-  "rfc3161": 295,
-  "ots": 295,
-  "both": 295,
+  "rfc3161": 296,
+  "ots": 296,
+  "both": 296,
   "pending": 0
  },
  "lock": {
@@ -38,7 +38,7 @@
    "counts": 0,
    "post-lock": 5,
    "unstamped": 0,
-   "no game": 28
+   "no game": 101
   },
   "calls": {
    "counts": 0,
@@ -57,12 +57,12 @@
   "counts": 0,
   "post-lock": 5,
   "unstamped": 0,
-  "no game": 28
+  "no game": 101
  },
- "revealed": 23,
+ "revealed": 33,
  "unrevealable": 0,
  "first": "2026-11-03T15:16:34.243Z",
- "last": "2026-11-20T15:13:36.718Z",
+ "last": "2026-12-30T17:04:43.468Z",
  "weeks": {
   "2026-11-08": {
    "batches": 99,
@@ -105,7 +105,7 @@
     "unstamped": 0,
     "no game": 11
    },
-   "revealed": 7,
+   "revealed": 11,
    "first": "2026-11-09T00:36:36.356Z",
    "last": "2026-11-15T23:12:56.518Z",
    "digest": "5365825385034fd604e9dc5ee0d7970e16c73e8a9c236d2b0d779e13ff213dcf"
@@ -128,10 +128,33 @@
     "unstamped": 0,
     "no game": 6
    },
-   "revealed": 0,
+   "revealed": 6,
    "first": "2026-11-16T00:39:53.567Z",
    "last": "2026-11-20T15:13:36.718Z",
    "digest": "0a9db53156d6894e1f538679cc6ba957afbdd66fa6305d5157267da361767f45"
+  },
+  "2027-01-03": {
+   "batches": 1,
+   "heartbeats": 0,
+   "calls": 73,
+   "byClass": {
+    "odds": 0,
+    "rates": 0,
+    "projections": 73,
+    "calls": 0,
+    "campaign": 0
+   },
+   "stampedBoth": 1,
+   "lock": {
+    "counts": 0,
+    "post-lock": 0,
+    "unstamped": 0,
+    "no game": 73
+   },
+   "revealed": 0,
+   "first": "2026-12-30T17:04:43.468Z",
+   "last": "2026-12-30T17:04:43.468Z",
+   "digest": "9bda0675cbdf2d732c9d6b9236a3ccb0d56d31b11923069669df47a70db0e3bf"
   }
  }
 }
