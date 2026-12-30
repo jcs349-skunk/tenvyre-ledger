@@ -1,0 +1,14 @@
+{
+ "schema": "tenvyre-ledger-root-v1",
+ "id": "2026-12-30T231154Z",
+ "at": "2026-12-30T23:11:54.670Z",
+ "root": "f907a182c1196278fe3f3a19f42008fe79856a71efffaa6a8dbb54e4efb74f7c",
+ "count": 1,
+ "rfc3161": {
+  "genTime": "2026-12-30T23:11:55.021Z",
+  "file": "2026-12-30T231154Z.tsr"
+ },
+ "ots": {
+  "file": "2026-12-30T231154Z.ots"
+ }
+}
