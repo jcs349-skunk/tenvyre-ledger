@@ -8,16 +8,20 @@ wasn't edited, trimmed or picked afterwards.
 
 ## How it works
 
-Every hour during the season, every new call is sealed in a private repository and fingerprinted:
+Every new call is sealed in a private repository and fingerprinted. That runs hourly, day and evening, from February through
+the first week of November, and once a day the rest of the year:
 
 - each call gets a random **salt** and is hashed (`sha256`), so nobody can guess a call from its fingerprint;
-- the hour's fingerprints are combined into one **root** (a Merkle tree), which commits to every call **and to how many
+- each run's fingerprints are combined into one **root** (a Merkle tree), which commits to every call **and to how many
   there were**;
 - the root is **time-stamped by two outside services**: an RFC 3161 timestamping authority (FreeTSA), which signs the
   time to the second, and OpenTimestamps, which anchors it to Bitcoin within hours.
 
-Only the roots, the counts and the two timestamp files are published here. An hour with no new calls still publishes
-a root (a "heartbeat"), so a missing hour would show.
+Only the roots, the counts and the two timestamp files are published here. A run with no new calls still publishes
+a root (a "heartbeat"), so a missing run would show.
+
+One gap: the ledger was switched off by mistake from November 20 to December 30, 2026. Projections made in that time were
+sealed when it restarted, so their timestamps prove that later date, not the day they were made.
 
 Later, calls are **revealed** with their salt and proof, so anyone can check them against the root published before
 the game. Some are revealed a week after they're made; others are revealed by a sample drawn after the season from a
