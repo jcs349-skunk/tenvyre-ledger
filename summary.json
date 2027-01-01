@@ -1,24 +1,24 @@
 {
  "schema": "tenvyre-audit-summary-v1",
- "at": "2026-12-31T23:11:57.848Z",
+ "at": "2027-01-01T23:11:51.756Z",
  "committed": {
   "odds": 0,
   "rates": 0,
-  "projections": 109,
+  "projections": 110,
   "calls": 0,
   "campaign": 0,
-  "total": 109
+  "total": 110
  },
  "roots": {
-  "batches": 298,
+  "batches": 299,
   "heartbeats": 271,
-  "calls": 109,
+  "calls": 110,
   "matches": true
  },
  "stamped": {
-  "rfc3161": 298,
-  "ots": 298,
-  "both": 298,
+  "rfc3161": 299,
+  "ots": 299,
+  "both": 299,
   "pending": 0
  },
  "lock": {
@@ -38,7 +38,7 @@
    "counts": 0,
    "post-lock": 5,
    "unstamped": 0,
-   "no game": 104
+   "no game": 105
   },
   "calls": {
    "counts": 0,
@@ -57,12 +57,12 @@
   "counts": 0,
   "post-lock": 5,
   "unstamped": 0,
-  "no game": 104
+  "no game": 105
  },
  "revealed": 33,
  "unrevealable": 0,
  "first": "2026-11-03T15:16:34.243Z",
- "last": "2026-12-31T23:11:57.848Z",
+ "last": "2027-01-01T23:11:51.756Z",
  "weeks": {
   "2026-11-08": {
    "batches": 99,
@@ -134,27 +134,27 @@
    "digest": "0a9db53156d6894e1f538679cc6ba957afbdd66fa6305d5157267da361767f45"
   },
   "2027-01-03": {
-   "batches": 3,
+   "batches": 4,
    "heartbeats": 0,
-   "calls": 76,
+   "calls": 77,
    "byClass": {
     "odds": 0,
     "rates": 0,
-    "projections": 76,
+    "projections": 77,
     "calls": 0,
     "campaign": 0
    },
-   "stampedBoth": 3,
+   "stampedBoth": 4,
    "lock": {
     "counts": 0,
     "post-lock": 0,
     "unstamped": 0,
-    "no game": 76
+    "no game": 77
    },
    "revealed": 0,
    "first": "2026-12-30T17:04:43.468Z",
-   "last": "2026-12-31T23:11:57.848Z",
-   "digest": "3a916fed5f84bffd1fc65091704e6c1e75707ef66c57f2141416190b5ad8bbea"
+   "last": "2027-01-01T23:11:51.756Z",
+   "digest": "f17cb848ec69e54d4a092cdd43b1a8a447b6995c4bde81f6430d7ea3796e4ee8"
   }
  }
 }
